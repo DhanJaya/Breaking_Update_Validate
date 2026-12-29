@@ -13,5 +13,6 @@ public class Ranges {
 
     public String getRange(Range<Integer> range) {
         return range.toString();
+
     }
 }
